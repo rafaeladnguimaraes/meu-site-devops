@@ -32,6 +32,10 @@ jobs:
             echo "Erro: index.html não encontrado!"
             exit 1
           fi
+      
+      - name: Mostrar data
+        run: date
+        
 
       - name: Validação concluída
         run: echo "Arquivo OK"
